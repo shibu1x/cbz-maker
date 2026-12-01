@@ -1,4 +1,4 @@
-FROM python:3.14-slim
+FROM python:3.14.10-slim
 
 # Set environment variables for non-interactive installations
 ENV DEBIAN_FRONTEND=noninteractive
@@ -16,7 +16,5 @@ COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
-
-RUN python -m compileall -f .
 
 ENTRYPOINT ["python", "main.py"]

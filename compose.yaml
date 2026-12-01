@@ -1,10 +1,7 @@
 services:
   dev:
     # docker compose run --rm dev
-    image: ${REGISTRY}/cbz-maker:dev
-    build:
-      context: ./app
-      dockerfile: Dockerfile.dev
+    image: ${REGISTRY}/cbz-maker:latest
     tty: true
     volumes:
       - "./app:/app"
